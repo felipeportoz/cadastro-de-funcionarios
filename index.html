@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Funcionários</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="cabecalho-sistema">
+    <div class="container-logo">
+        <div class="logo-redondo">
+            <img src="rh.png" alt="Logo RH" class="imagem-logo">
+        </div>
+    </div>
+    <h1 class="titulo-sistema">Consulta de Funcionários</h1>
+    <div class="container-busca">
+        <input type="number" id="input-busca" placeholder="Digite o ID desejado" min="1">
+    </div>
+</header>
+
+    <div class="corpo-layout">
+        <aside class="menu-lateral">
+            <button class="item-menu ativo">Funcionários</button>
+            <button class="item-menu">Departamentos</button>
+            <button class="item-menu">Filiais</button>
+            <button class="item-menu">Diretoria</button>
+            <button class="item-menu">Gerência</button>
+        </aside>
+
+        <main class="palco-exibicao">
+            <div class="cartao-usuario" id="card">
+                
+                <div class="bloco-midia">
+                    <div class="moldura-foto">
+                        <img src="" alt="Foto do Funcionário" id="foto-perfil">
+                    </div>
+                    <button class="botao-alterar">Alterar</button>
+                    <span id="txt-id" class="badge-id">ID: --</span>
+                </div>
+
+                <div class="bloco-detalhes">
+                    <h2 id="info-nome" class="nome-titulo">Carregando...</h2>
+                    <div class="tag-cargo" id="info-cargo">Cargo: --</div>
+                    <p class="detalhe-linha"><strong>Departamento:</strong> <span id="info-depto">--</span></p>
+                    <p class="detalhe-linha demail" id="info-email">--</p>
+                </div>
+                
+            </div>
+
+            <div class="botoes-navegacao">
+                <button id="btn-anterior" class="botao-acao secundario">Anterior</button>
+                <button id="btn-proximo" class="botao-acao primario">Próximo</button>
+            </div>
+        </main>
+    </div>
+
+    <footer class="rodape-sistema">
+        <p>Desenvolvido por: <span class="autor-assinatura">Felipe Porto</span></p>
+    </footer>
+
+</body>
+</html>
